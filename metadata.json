@@ -1,0 +1,6 @@
+{
+  "name": "Cream Stop Cafe",
+  "description": "Premium, colorful, immersive cafe website for Cream Stop Cafe — scoops, shakes, waffles, pizzas, and delightful treats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
